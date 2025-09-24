@@ -1,0 +1,17 @@
+[package]
+name = "AptoReceipts"
+version = "1.0.0"
+authors = ["hackathon-team"]
+
+[addresses]
+aptos_receipts = "0x3894481b4dab10b691e954de7836b39fab6ea587861a613792aabd2f21008747"
+
+[dev-addresses]
+aptos_receipts = "0x3894481b4dab10b691e954de7836b39fab6ea587861a613792aabd2f21008747"
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "mainnet"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]
