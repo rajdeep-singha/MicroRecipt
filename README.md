@@ -7,6 +7,11 @@
   real-world shopping receipts while enabling advertisers to purchase anonymized consumer data.
 </p>
 
+<h2>OUR CORE ARCHITECTURE </h2>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a911092d-b7e6-45e6-bbc3-9e4026c8e392"  />
+</p>
+
 <hr />
 
 <h2>🚀 Features</h2>
