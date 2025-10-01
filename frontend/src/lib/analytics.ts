@@ -76,7 +76,7 @@ class AnalyticsService {
     }
   }
 
-  // Get OCR data for specific user
+  // Get OCR data for specific user 
   getUserOCRData(userAddress: string): OCRAnalytics[] {
     const allData = this.getStoredData();
     return allData.filter(item => item.user_address === userAddress);
